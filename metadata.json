@@ -1,0 +1,6 @@
+{
+  "name": "Canon USB Print",
+  "description": "Offline Android USB OTG direct printing utility for Canon PIXMA MG2570S supporting PDF, photos, and office documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

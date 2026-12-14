@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Canon USB Print</string>
+    <string name="app_full_title">Canon USB Direct Print – MG2570S</string>
+    <string name="app_subtitle">Direct USB OTG Printing • Offline Ready</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_permission_needed">USB Permission Required</string>
+    <string name="status_error">Communication Error</string>
+    <string name="action_connect_usb">Connect USB Printer</string>
+    <string name="action_reconnect">Reconnect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_print_pdf">Print PDF</string>
+    <string name="action_print_photo">Print Photo</string>
+    <string name="action_print_doc">Print Document</string>
+    <string name="action_print_settings">Print Settings</string>
+    <string name="action_print_history">Print History</string>
+    <string name="action_start_print">Send to Canon MG2570S</string>
+</resources>
